@@ -1,17 +1,18 @@
 COFRINHO EM JAVA
 
 Projeto em Java que simula um cofrinho onde é possível adicionar, remover, listar moedas e converter o valor total para Real.
-O sistema trabalha com Real, Dólar e Euro, somando automaticamente moedas iguais.
 
 FUNCIONALIDADES:
 
-Adicionar moedas (somando valores iguais)
+- Adicionar moedas
 
-Remover moedas
+- Remover moedas
 
-Listar todas as moedas
+- Subrtrair o valor da moeda especificada
 
-Converter todo o saldo para Real
+- Listar todas as moedas
+
+- Converter todo o saldo para Real
 
 
 ESTRUTURA:
